@@ -4,7 +4,7 @@ import adventOfCode.Solution
 fun main(args: Array<String>) {
     args.map(String::toIntOrNull).forEach {
         try {
-            val solution = Class.forName("years.2025.Solution%02d".format(it)).kotlin.objectInstance
+            val solution = Class.forName("years.2026.Solution%02d".format(it)).kotlin.objectInstance
             if (solution is Solution<*>) {
                 println("Day $it:")
                 solution.run()
